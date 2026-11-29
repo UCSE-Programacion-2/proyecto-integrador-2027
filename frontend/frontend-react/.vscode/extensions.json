@@ -4,8 +4,8 @@
     "esbenp.prettier-vscode",
     "stylelint.vscode-stylelint",
     "usernamehw.errorlens",
-    "dsznajder.es7-react-js-snippets",
-    "formulahendry.auto-rename-tag",
-    "ecmel.vscode-html-css"
+    "deque-systems.vscode-axe-linter",
+    "bradlc.vscode-tailwindcss",
+    "dsznajder.es7-react-js-snippets"
   ]
 }

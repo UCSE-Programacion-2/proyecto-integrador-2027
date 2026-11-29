@@ -41,8 +41,10 @@ Para el Proyecto Integrador, se recomienda seguir esta organización MVC **direc
 
 ## Variables de entorno (ejemplo)
 
-Creá un `.env.example` (no suban el `.env` real):
+Duplicá `.env.example` como `.env` (no suban el `.env` real):
 
-- `MONGO_URL`
-- `PORT`
+- `PORT` (ej. `4000`)
+- `MONGO_URI`
+- `JWT_SECRET`
+- `NODE_ENV`
 

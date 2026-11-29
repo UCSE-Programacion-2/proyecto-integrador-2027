@@ -18,3 +18,4 @@ yarn-error.log*
 # Archivos de build
 dist/
 build/
+

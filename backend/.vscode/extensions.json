@@ -3,6 +3,7 @@
     "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
     "usernamehw.errorlens",
-    "mongodb.mongodb-vscode"
+    "mongodb.mongodb-vscode",
+    "humao.rest-client"
   ]
 }

@@ -1,12 +1,15 @@
 {
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.linkedEditing": true,
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": "explicit",
     "source.fixAll.stylelint": "explicit"
   },
+  "eslint.useFlatConfig": true,
   "eslint.validate": ["javascript"],
   "stylelint.validate": ["css"],
+  "livePreview.portNumber": 5500,
   "editor.minimap.enabled": false,
   "editor.lineNumbers": "on",
   "editor.rulers": [100],
@@ -35,8 +38,9 @@
   },
   "css.lint.unknownProperties": "warning",
   "css.lint.duplicateProperties": "warning",
-  "css.lint.unknownAtRules": "warning",
+  "css.lint.unknownAtRules": "ignore",
   "files.autoSave": "onFocusChange",
+  "files.eol": "\n",
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
   "explorer.confirmDelete": true,
