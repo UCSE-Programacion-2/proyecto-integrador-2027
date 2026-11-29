@@ -1,7 +1,7 @@
-# Backend (Node.js + Express + Mongoose)
+# Backend (Node.js + Express 5 + Mongoose 8)
 
 ## Objetivo
-Construir el backend de la app como una API (idealmente REST) que el frontend consumirá.
+Construir el backend de la app como una API REST que el frontend consumirá.
 
 ## Qué se espera que exista (mínimo)
 
@@ -25,7 +25,7 @@ Para el Proyecto Integrador, se recomienda seguir esta organización MVC **direc
 
 ## Endpoints y documentación
 
-- Documenten los endpoints (por ejemplo en `docs/endpoints.md` o en un archivo dentro de `backend/`).
+- Documenten los endpoints (por ejemplo en `docs/sprint-2/api-contract.md` o mediante archivos `.http` de **REST Client** / colección de Postman).
 - Para cada endpoint, aclarar:
   - método HTTP (`GET/POST/...`)
   - ruta
@@ -34,17 +34,16 @@ Para el Proyecto Integrador, se recomienda seguir esta organización MVC **direc
 
 ## Checklist
 
-- [ ] Se puede ejecutar el backend con `npm install` y `npm run dev` (o el comando equivalente).
-- [ ] Hay al menos 1 modelo Mongoose implementado (y con validaciones).
-- [ ] Hay endpoints funcionales (al menos un flujo completo end-to-end con el frontend).
-- [ ] Los errores devuelven respuestas claras.
+- [ ] Se puede ejecutar el backend con `npm install` y `npm run dev` (`node --watch --env-file-if-exists=.env server.js`).
+- [ ] Hay modelos Mongoose implementados y con validaciones reales del comercio.
+- [ ] Hay endpoints funcionales (flujo completo end-to-end con el frontend).
+- [ ] Los errores devuelven respuestas JSON claras y códigos HTTP semánticos.
 
-## Variables de entorno (ejemplo)
+## Variables de entorno (`.env.example`)
 
-Duplicá `.env.example` como `.env` (no suban el `.env` real):
+Duplicá `.env.example` como `.env` (nunca suban el `.env` real al repositorio):
 
-- `PORT` (ej. `4000`)
-- `MONGO_URI`
-- `JWT_SECRET`
-- `NODE_ENV`
-
+- `PORT=4000`
+- `MONGO_URI=mongodb://127.0.0.1:27017/nombre-base-datos`
+- `JWT_SECRET=reemplazar_por_secreto_seguro_en_desarrollo`
+- `NODE_ENV=development`
