@@ -1,104 +1,106 @@
-# Sprint 0 - Relevamiento
+# Proyecto Integrador — Sprint 0: Configuración y Relevamiento
 
-## Objetivo
-Dejar documentado el punto de partida del proyecto: el local/servicio (contexto real) y la base visual (logo y referencias) para que el resto del equipo pueda diseñar y construir con criterios claros.
-
-## Qué tenés que entregar en esta carpeta
-
-1. `relevamiento.md`
-   - Resumen del local/negocio (qué ofrece, público, horarios si aplica).
-   - Problemas o necesidades detectadas (2 a 5).
-   - Características del espacio/operación que impacten en la app (ej.: turnos, catálogo, modo de atención, etc.).
-
-2. `fotos/`
-   - Mínimo 5 fotos representativas (ideal 10 a 15).
-   - Indicá en el `relevamiento.md` qué aporta cada conjunto de fotos (por ejemplo: “zona de atención”, “entrada”, “cartelería”).
-
-3. `logo/`
-   - Archivo(s) del logo (SVG/PNG).
-   - Versión original si la consiguen (fuente oficial, si existe).
-   - Si no hay logo oficial: una propuesta inicial con una breve justificación (colores, estilo, tipografía).
-
-4. (Opcional) `extras/`
-   - Paleta de colores aproximada (con HEX o equivalente).
-   - Capturas de referencias (competidores, inspiraciones, etc.).
-   - Medidas o croquis simples si son relevantes.
-
-## Errores comunes de esta etapa
-
-Ver **[errores-comunes.md](./errores-comunes.md)** (Classmoji.io, README, tablero, milestones).
-
-## Checklist (para que no falte nada)
-
-- [ ] Hay un `relevamiento.md` con resumen y decisiones iniciales.
-- [ ] Hay fotos ordenadas y descriptivas.
-- [ ] Está el logo (o una propuesta inicial) con referencia a por qué se elige.
-- [ ] Queda claro qué información del mundo real impacta en la app.
-
-## Criterio de corrección
-
-Se evalúa la claridad del documento, la evidencia (fotos/logo) y que el relevamiento “se traduzca” en decisiones para el Sprint 1.
+* **Módulo Asociado:** Transversal (Onboarding de Ingeniería y Producto)
+* **Tema:** Infraestructura colaborativa, conformación operativa del equipo y elección de Cliente Real en Jujuy
+* **Presentación del Enunciado:** `19/04/2027`
+* **Fecha de Cierre (Entrega):** `03/05/2027` *(Duración: 2 semanas)*
+* **Diagnóstico rápido:** ver **[errores-comunes.md](./errores-comunes.md)** (Classmoji.io, `README.md`, tablero y milestones)
 
 ---
 
-## Requisitos de viabilidad del negocio (para aprobar)
+## 1. Objetivo del Sprint
 
-El negocio elegido debe cumplir requisitos mínimos (no se aceptan negocios genéricos o inexistentes):
+Establecer las bases del entorno de trabajo colaborativo y validar la viabilidad técnica del negocio elegido, dejando documentado el contexto real del comercio y su identidad visual (logo, fotos y referencias). Al finalizar este Sprint, el equipo debe funcionar como una unidad operativa con herramientas configuradas y un cliente real definido de la provincia de Jujuy.
 
-1. **Existencia real**: comercio/emprendimiento local (Jujuy) con al menos una red social activa o local físico.
-2. **Complejidad del catálogo**: permitir al menos 3 categorías de productos.
-3. **Variabilidad de atributos**: productos con atributos que justifiquen base de datos (talle, color, stock, precio, descripción, imagen).
-4. **Potencial de gestión (Admin)**: procesos que se digitalicen vía CRUD (ej.: actualizar precios, stock, baja de productos discontinuados).
-5. **Disponibilidad de activos**: capacidad de conseguir/fotografiar al menos 10-15 productos reales y el logo del comercio.
+---
 
-## Configuración del repositorio y README (obligatorio)
+## 2. Pautas de Viabilidad para el E-commerce (Requisitos para Aprobar)
 
-El `README.md` es la cara del proyecto y debe incluir (como “panel de control” del equipo para docentes):
+Para que el proyecto sea aprobado por la cátedra, el negocio elegido debe cumplir **todos** los siguientes requisitos mínimos (**no se aceptan negocios genéricos ni ficticios**):
 
-1. **Nombre del equipo**
-2. **Integrantes**: nombre, apellido y link a GitHub
-3. **Ficha del cliente**:
-   - nombre del comercio
-   - rubro
-   - links a redes/mapeo al local
-   - breve justificación de por qué es viable un CRUD
-4. **Acceso a herramientas**:
-   - link directo al tablero de `GitHub Projects`
+1. **Existencia Real:** debe ser un comercio o emprendimiento local de la provincia de **Jujuy** que posea, al menos, una red social activa o un local físico verificable.
+2. **Complejidad del Catálogo:** el negocio debe permitir modelar al menos **3 categorías de productos** (ej. en indumentaria: *Remeras*, *Pantalones*, *Accesorios*).
+3. **Variabilidad de Atributos:** los productos deben contar con atributos concretos que justifiquen una base de datos documental (`nombre`, `categoría`, `precio`, `stock`, `talle/medida/variante`, `descripción`, `imagen`, etc.).
+4. **Potencial de Gestión (Admin / Backoffice):** el comercio debe tener procesos reales digitalizables mediante un **CRUD** (carga de nuevos productos, actualización de precios de temporada, control de stock, baja de artículos discontinuados).
+5. **Disponibilidad de Activos:** el equipo debe poder relevar o fotografiar al menos **10 a 15 productos reales** y obtener (o proponer justificadamente) el **logo** del comercio.
 
-## Entregables formales del Sprint 0
+> 🔒 **Recordatorio Ley 25.326 (Protección de Datos Personales):** relevá únicamente productos, catálogo público e identidad visual del comercio. Nunca subas al repositorio datos personales reales de clientes, empleados, facturación ni credenciales privadas.
 
-1. Aceptación del repositorio en **Classmoji.io** (todo el equipo incorporado dentro del repo oficial en `UCSE-Programacion-2`).
-2. `README.md` inicializado con la información anterior en la rama `main`.
-3. Tablero de proyecto creado con columnas: `Backlog`, `To Do`, `In Progress`, `Done`.
-4. **Milestones**: cargar fechas de cierre de los 4 sprints siguientes (Módulos 1 a 4).
-5. **Bitácora Técnica**: inicializar la sección de Sprint 0 en `docs/devlog/DEVLOG.md`.
-6. (Recomendado) Instalar `git hooks` para **Conventional Commits**:
-   - ejecutar `node scripts/install-git-hooks.mjs`
+---
 
-## Sprint Review en video (obligatorio)
+## 3. Configuración del Repositorio y `README.md` Raíz
 
-Además de los entregables técnicos, cada equipo debe entregar un video corto de Sprint Review respaldado por su `docs/devlog/DEVLOG.md`.
+El archivo **[README.md](../../README.md)** en la raíz del repositorio es la cara del proyecto y actúa como el **"Panel de Control"** para el equipo docente. Debe quedar inicializado en la rama `main` con:
 
-- Duración sugerida: 4 a 6 minutos.
-- Formato: link público (Drive, YouTube no listado o Loom) en el `README.md` del repo y/o en el documento de entrega del sprint.
-- Participación: deben hablar todos los integrantes.
+1. **Primera línea obligatoria:** enlace directo al tablero de `GitHub Projects` del equipo.
+2. **Nombre del Equipo / Proyecto:** un nombre claro o creativo que los identifique.
+3. **Integrantes:** apellido, nombre y enlace al perfil de GitHub de cada miembro.
+4. **Ficha del Cliente Real:**
+   * Nombre del comercio elegido en Jujuy.
+   * Rubro (Gastronómico, Textil, Librería, Servicios, etc.).
+   * Links a red/es social/es activas y/o ubicación en Google Maps del local físico.
+   * Breve justificación técnica de por qué su catálogo es viable para un E-commerce con CRUD.
 
-Contenido mínimo (Sprint 0):
+---
 
-1. Presentación del equipo y asignación de roles del sprint:
-   - quién actuó como Product Owner (PO)
-   - quién actuó como Scrum Master (SM)
-   - quiénes asumieron tareas de desarrollo
-2. Qué hizo cada integrante para completar el relevamiento.
-3. Qué salió bien y debería mantenerse para el Sprint 1.
-4. Qué salió mal o costó más de lo esperado.
-5. Qué acciones de mejora concretas aplicarán en el próximo sprint.
-6. Evidencia breve del tablero y acuerdos iniciales (issues, columnas, milestones).
+## 4. Documentación a Entregar Dentro de `docs/sprint-0/`
 
-Recursos comunes:
+1. **`relevamiento.md`**
+   * Resumen del local/emprendimiento (qué ofrece, público objetivo, modalidad de atención y horarios si aplica).
+   * Problemas u oportunidades detectadas (entre 2 y 5) que el E-commerce ayudará a resolver.
+   * Características operativas que impactan directamente en el diseño de la app (categorías, variantes de productos, retiro/envío, gestión de catálogo).
+2. **`fotos/`**
+   * Mínimo **5 fotos representativas** del local o sus productos reales (**ideal: 10 a 15 productos** livianos/comprimidos para usar luego en el catálogo).
+   * Indicar en `relevamiento.md` qué aporta cada grupo de imágenes (ej.: *frente/cartelería*, *productos destacados*, *packaging*).
+3. **`logo/`**
+   * Archivo(s) del logo en `SVG` o `PNG` con fondo transparente (versión oficial si existe).
+   * Si el emprendimiento aún no tiene logo formal: incluir una propuesta inicial con breve justificación de colores, estilo y tipografía.
+4. **`extras/` *(Opcional recomendado)***
+   * Paleta de colores relevada con códigos `HEX`.
+   * Capturas de referencias visuales o inspiraciones de diseño para el Sprint 1.
 
-- Plantilla sugerida: **[../sprint-review/sprint-review-template.md](../sprint-review/sprint-review-template.md)**
-- Rubrica de evaluacion: **[../sprint-review/sprint-review-rubrica.md](../sprint-review/sprint-review-rubrica.md)**
-- Checklist estudiantes: **[../sprint-review/sprint-review-checklist-estudiantes.md](../sprint-review/sprint-review-checklist-estudiantes.md)**
-- Checklist docentes: **[../sprint-review/sprint-review-checklist-docentes.md](../sprint-review/sprint-review-checklist-docentes.md)**
+---
 
+## 5. Entregables Formales y Checklist del Sprint 0
+
+* [ ] **Aceptación en Classmoji.io:** todo el equipo unido e incorporado al repositorio oficial provisto por la cátedra dentro de la organización `UCSE-Programacion-2` ([Unirse en Classmoji.io](https://app.classmoji.io/join/-UzFuwUd_cad5Igk)).
+* [ ] **`README.md` Raíz Inicializado:** datos del equipo, ficha del cliente de Jujuy y link al tablero en la primera línea.
+* [ ] **Tablero de `GitHub Projects` Configurado:** creado, público para docentes y estructurado con las columnas `Backlog`, `To Do`, `In Progress` y `Done`.
+* [ ] **Hitos (`Milestones`) Cargados:** fechas de cierre 2027 registradas en el repositorio para los 4 Sprints siguientes:
+  * Sprint 1: `17/06/2027`
+  * Sprint 2: `09/08/2027`
+  * Sprint 3: `27/09/2027`
+  * Sprint 4 / Demo Day: `25/10/2027`
+* [ ] **Carpeta `docs/sprint-0/` Completa:** `relevamiento.md`, `fotos/` y `logo/` con trazabilidad hacia las decisiones del Sprint 1.
+* [ ] **Bitácora Técnica Inicializada:** sección de Sprint 0 completada en **[../devlog/DEVLOG.md](../devlog/DEVLOG.md)**.
+* [ ] **Git Hooks Locales Activados *(Recomendado)*:** cada integrante ejecutó `node scripts/install-git-hooks.mjs` para validar **Conventional Commits** antes de cada commit.
+
+### Criterio de Corrección
+Se evalúa la viabilidad real del comercio elegido, el orden y completitud del entorno en GitHub (`README.md`, `GitHub Projects`, `Milestones`), la evidencia documental (`relevamiento.md`, fotos y logo) y que el relevamiento se traduzca en criterios accionables para maquetar en el Sprint 1.
+
+---
+
+## 6. Sprint Review en Video (Obligatorio)
+
+Cada equipo debe entregar un video corto de **Sprint Review** respaldado por su `docs/devlog/DEVLOG.md`:
+
+* **Duración sugerida:** 4 a 6 minutos.
+* **Formato:** enlace público o no listado (`YouTube`, `Google Drive` con permisos de lectura o `Loom`) colocado en la tabla del `README.md` raíz.
+* **Participación:** deben hablar **todos los integrantes** del equipo.
+
+### Contenido Mínimo (Sprint 0)
+1. Presentación del equipo y asignación de roles Scrum del Sprint:
+   * Quién actuó como **Product Owner (PO)**.
+   * Quién actuó como **Scrum Master (SM)**.
+   * Quiénes asumieron tareas de relevamiento/desarrollo.
+2. Qué hizo concretamente cada integrante para completar el relevamiento y la configuración inicial.
+3. Evidencia en pantalla del repositorio, `README.md`, tablero `GitHub Projects` (columnas e issues iniciales) y `Milestones`.
+4. Qué salió bien y debería mantenerse para el Sprint 1.
+5. Qué costó más de lo esperado o generó bloqueos.
+6. Acciones concretas de mejora para arrancar el Sprint 1.
+
+### Recursos de Apoyo para el Sprint Review
+* Plantilla sugerida: **[../sprint-review/sprint-review-template.md](../sprint-review/sprint-review-template.md)**
+* Rúbrica de evaluación: **[../sprint-review/sprint-review-rubrica.md](../sprint-review/sprint-review-rubrica.md)**
+* Checklist estudiantes: **[../sprint-review/sprint-review-checklist-estudiantes.md](../sprint-review/sprint-review-checklist-estudiantes.md)**
+* Checklist docentes: **[../sprint-review/sprint-review-checklist-docentes.md](../sprint-review/sprint-review-checklist-docentes.md)**
