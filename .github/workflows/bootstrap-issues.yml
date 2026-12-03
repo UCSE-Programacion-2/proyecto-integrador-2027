@@ -1,0 +1,30 @@
+name: "Bootstrap Issues & Milestones (Cátedra)"
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  seed-backlog:
+    if: github.repository != 'UCSE-Programacion-2/proyecto-integrador-2027'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Crear Labels, Milestones e Issues pre-cargados (43 issues)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/seed-issues.mjs

@@ -32,8 +32,9 @@ El objetivo principal es simular un entorno de trabajo real de la industria del 
 
 No se evalúan entregas aisladas, sino la evolución trazable del producto a través de **Sprints**. **Si no se cumple el flujo metodológico, el código no se corrige.**
 
-1. **Gestión de Tareas (`GitHub Projects` — Ticket-Driven Development):**
-   * Todo el trabajo debe reflejarse en el tablero `GitHub Projects` enlazado en la primera línea del `README.md` raíz.
+1. **Gestión de Tareas (`GitHub Projects` — Backlog Pre-Cargado de 43 Issues):**
+   * Al crearse el repositorio del equipo, el workflow de cátedra (`scripts/seed-issues.mjs`) pre-carga **43 Issues segmentados** (Sprints 0 a 4), **5 Milestones** y **16 Labels** estándar.
+   * Todo el trabajo debe reflejarse en el tablero `GitHub Projects` enlazado en la primera línea del `README.md` raíz, vinculando estos Issues pre-cargados (sin inventar código fuera de ticket ni agrupar todo un Sprint en un único PR gigante).
    * **Regla de Oro:** *"Si no hay ticket en GitHub, ese código no existe"*. Nadie escribe código sin una Issue asignada en la columna `In Progress`.
 2. **Control de Versiones (`Git Flow` + `Conventional Commits`):**
    * El repositorio oficial se distribuye mediante **Classmoji.io** dentro de la organización `UCSE-Programacion-2` con la rama `main` protegida (prohibido hacer commits directos a `main`).
@@ -46,8 +47,9 @@ No se evalúan entregas aisladas, sino la evolución trazable del producto a tra
    * **Responsabilidad Total:** cada PR debe completar la sección obligatoria `## Uso de IA` detallando qué sugirió la IA y qué validó o corrigió manualmente el autor. No se acepta *copy-paste* acrítico: cada integrante es responsable de defender oralmente cualquier línea fusionada.
 5. **Bitácora Técnica y Decisiones de Arquitectura (`DEVLOG.md` / ADR):**
    * En cada Sprint se actualiza **[devlog/DEVLOG.md](./devlog/DEVLOG.md)** registrando aportes individuales (con links a Issues/PRs), bloqueos resueltos, validación de IA y decisiones de arquitectura con **[devlog/adr-template.md](./devlog/adr-template.md)**.
-6. **Sprint Reviews en Video (Sprints 0 a 4):**
+6. **Sprint Reviews en Video (Obligatorios — Sprints 0 a 4 con Issue dedicado):**
    * Al cerrar cada Sprint, todo el equipo graba y entrega un video de **Sprint Review** (hablan todos los integrantes) siguiendo la guía, plantilla y checklists de **[sprint-review/](./sprint-review/README.md)**.
+   * **Entrega formal:** además de registrar el link en la tabla del `README.md` raíz, el equipo **debe comentar el enlace en el Issue obligatorio de Video Sprint Review** (`[Sprint N — OBLIGATORIO] Entrega de Video Sprint Review N`) y cerrarlo.
 
 ---
 

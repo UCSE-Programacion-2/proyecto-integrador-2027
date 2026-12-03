@@ -8,11 +8,18 @@ jobs:
   validate-pr:
     runs-on: ubuntu-latest
     steps:
-      - name: Validar plantilla minima del PR
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validar plantilla minima y anti-oneshot del PR
         shell: bash
         env:
           PR_TITLE: ${{ github.event.pull_request.title }}
           PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           set -e
           BODY_FILE="$(mktemp)"
@@ -21,18 +28,29 @@ jobs:
           ERRORS=0
 
           if ! grep -Eq 'Closes #[0-9]+' "$BODY_FILE"; then
-            echo "ERROR: Falta 'Closes #N' en el cuerpo del PR."
+            echo "ERROR: Falta 'Closes #N' en el cuerpo del PR para vincular un Issue pre-cargado."
             ERRORS=1
           fi
 
           if ! grep -Eq 'Sprint [0-4]' "$BODY_FILE"; then
-            echo "ERROR: Falta informar el Sprint en la seccion de vinculacion."
+            echo "ERROR: Falta informar el Sprint (Sprint 0 a Sprint 4) en la seccion de vinculacion."
             ERRORS=1
           fi
 
           if ! grep -Eq '#[0-9]+' "$BODY_FILE"; then
             echo "ERROR: Falta referencia de Issue/Tarjeta."
             ERRORS=1
+          fi
+
+          if ! grep -Eiq '## Uso de IA' "$BODY_FILE"; then
+            echo "ERROR: Falta la seccion obligatoria '## Uso de IA' (CG8 / RA9)."
+            ERRORS=1
+          fi
+
+          CHANGED_FILES=$(git diff --name-only "$BASE_SHA..$HEAD_SHA" | wc -l | tr -d ' ')
+          echo "Archivos modificados en este PR: $CHANGED_FILES"
+          if [ "$CHANGED_FILES" -gt 18 ]; then
+            echo "::warning::Este PR modifica $CHANGED_FILES archivos. Recorda segmentar el trabajo (1 Issue = 1 Rama = 1 PR) y no hacer un oneshot del Sprint."
           fi
 
           if [ "$ERRORS" -ne 0 ]; then

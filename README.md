@@ -26,7 +26,8 @@ Tablero de GitHub Projects: [Link a tu tablero]
 | **Sprint 4** | Módulo 4 (U7–U8) | `27/09` → **Demo Day `25/10`** | **[Ver Sprint 4](./docs/sprint-4/README.md)** | Migración a React (SPA) + Deploy en Producción | *Link pendiente (12–15 min)* |
 
 ## 📝 Reglas de Contribución, Privacidad y Uso Ético de IA (CG8 / RA9)
-* **Ticket-Driven Development:** *"Si no hay Issue en GitHub Projects, ese código no existe"*.
+* **Backlog Pre-Cargado por la Cátedra (43 Issues):** al crearse el repositorio del equipo, se cargan automáticamente los **43 Issues** (Sprints 0 a 4) y **5 Milestones**. Cada Sprint incluye un **Issue obligatorio para la entrega del Video Sprint Review** (`video-review`).
+* **Ticket-Driven Development:** *"Si no hay Issue en GitHub Projects, ese código no existe"*. Trabajen de forma segmentada (`1 Issue = 1 Rama = 1 PR`) evitando *one-shots* de Sprint.
 * **Git Flow Estricto:** rama `main` protegida; 1 tarjeta = 1 rama (`feat/...`, `fix/...`, `chore/...`) con **[Conventional Commits](./docs/convencional-commits.md)** (`node scripts/install-git-hooks.mjs`).
 * **Pull Requests:** requieren **2 aprobaciones** (*Code Review* de compañeros) y enlazar su Issue con `Closes #ID`. Guía paso a paso en **[docs/como-ejecutar.md](./docs/como-ejecutar.md)**.
 * **Uso Ético de IA en el Proyecto Integrador:** permitido como herramienta de productividad profesional, con **declaración obligatoria** en cada PR (`## Uso de IA`) y validación documentada en la Bitácora Técnica. No se acepta código sin comprensión ni defensa individual.
